@@ -30,7 +30,9 @@ export default function Page() {
     // As of 260324, Matt, Eric, and Michelle are the only ones who should be excluded
     // As of 260923, force Phil to be selected today. Random nexxt time and Mike the next.
     // Interviee's that have actually been selected: Ryan C, Mellanie R, Justin B, Taylor K, Sara W, Mickala W, Joe L, Scott V, Jami M, Bruce B, Elle L, Chris R
-  const [employees, setEmployees] = useState<Employee[]>(
+    // From now on we have to rotate between Treasury -> Cap Mark -> IT -> Cap Mark -> Treasury -> Cap Mark...
+    // Must be Tech on 11/18, next rotation will be only Capital Markets Solutions
+    const [employees, setEmployees] = useState<Employee[]>(
 [
     {
         "id": "0111d695-1bad-4350-adbb-bd99368b65f3",
@@ -38,7 +40,7 @@ export default function Page() {
         "teamId": "630ceffa-fe87-43e6-8dcb-2f25b8064913",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "726dff84-e081-4dc6-93e0-104a6a466858",
@@ -46,7 +48,7 @@ export default function Page() {
         "teamId": "630ceffa-fe87-43e6-8dcb-2f25b8064913",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "700c5fd6-292c-42fe-80c7-82e3dfb77f88",
@@ -54,15 +56,15 @@ export default function Page() {
         "teamId": "630ceffa-fe87-43e6-8dcb-2f25b8064913",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "e3d8153a-7ffc-4ea2-857b-c4f8c116b188",
         "name": "Phil Graves",
         "teamId": "630ceffa-fe87-43e6-8dcb-2f25b8064913",
-        "interviewer": true,
+        "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "8dcf52b7-3ce7-47df-9767-60a12108feac",
@@ -84,8 +86,8 @@ export default function Page() {
         "id": "9b5e1867-9e2f-4f01-97ae-4dfdd771d346",
         "name": "Katie Wilson",
         "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
-        "interviewer": false,
-        "intervieweeUsed": false,
+        "interviewer": true,
+        "intervieweeUsed": true,
         "excluded": false
     },
     {
@@ -142,7 +144,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": true
+        "excluded": false
     },
     {
         "id": "51ecad0f-21b4-4ea9-bf43-5e4629270d6c",
@@ -150,7 +152,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": true
+        "excluded": false
     },
     {
         "id": "44da3239-96db-476b-9e8e-7c186dfcb7e5",
@@ -158,7 +160,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": true
+        "excluded": false
     },
     {
         "id": "e36c8443-f331-4032-acc9-d1837ce71e19",
@@ -166,7 +168,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": true
+        "excluded": false
     },
     {
         "id": "9515e70a-23ec-4cc3-b81b-adebe98388d2",
@@ -214,7 +216,7 @@ export default function Page() {
         "teamId": "630ceffa-fe87-43e6-8dcb-2f25b8064913",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "7eb7cd86-9860-41dc-83df-215cdf663cf7",
@@ -230,7 +232,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": true
+        "excluded": false
     },
     {
         "id": "c33212d6-071c-4864-880c-567bc9f49a2e",
@@ -262,7 +264,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": true
+        "excluded": false
     },
     {
         "id": "1c22be41-f462-4493-bf16-beefde6bb06d",
@@ -270,7 +272,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": true
+        "excluded": false
     },
     {
         "id": "8fde1464-b9d1-4b1f-86df-1fe23235f63b",
@@ -278,7 +280,7 @@ export default function Page() {
         "teamId": "630ceffa-fe87-43e6-8dcb-2f25b8064913",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "9e19891a-4bc4-4f2d-8b69-b629cfa19979",
@@ -286,7 +288,7 @@ export default function Page() {
         "teamId": "630ceffa-fe87-43e6-8dcb-2f25b8064913",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": false
+        "excluded": true
     }
 ]
 );
