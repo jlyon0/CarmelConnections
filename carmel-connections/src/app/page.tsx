@@ -24,14 +24,21 @@ export default function Page() {
     {
         "id": "b4190570-7a17-4da5-8bbd-58512f7c2e08",
         "name": "Client Relations"
+    },
+    {
+        "id": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
+        "name": "Dynamic Servicing™"
     }
 ]);
-    // High ups who don't participate: Christa, Bruce, Michelle, Mike, Eric, Matt
+    // High ups who don't participate: Christa, Michelle, Mike, Eric, Matt
     // As of 260324, Matt, Eric, and Michelle are the only ones who should be excluded
     // As of 260923, force Phil to be selected today. Random nexxt time and Mike the next.
-    // Interviee's that have actually been selected: Ryan C, Mellanie R, Justin B, Taylor K, Sara W, Mickala W, Joe L, Scott V, Jami M, Bruce B, Elle L, Chris R
-    // From now on we have to rotate between Treasury -> Cap Mark -> IT -> Cap Mark -> Treasury -> Cap Mark...
-    // Must be Tech on 11/18, next rotation will be only Capital Markets Solutions
+    // Interviee's that have actually been selected: 
+    // Christa W, Ryan C, Mellanie R, Justin B, Taylor K, Sara W, Mickala W, Joe L, 
+    // Scott V, Jami M, Bruce B, Elle L, Kayla B, Chris R, Phil G, Katie W, Chris A, ...
+    // Need to work down Dynamic Servicing:
+    // Rotate between Treasury -> Dynamic Servicing -> Cap Mark -> Dynamic Servicing -> IT -> Dynamic Servicing -> Treasury -> Dynamic Servicing...
+    // Must be Dynamic Servicing on 12/16, next rotation will be Capital Markets Solutions
     const [employees, setEmployees] = useState<Employee[]>(
 [
     {
@@ -69,7 +76,7 @@ export default function Page() {
     {
         "id": "8dcf52b7-3ce7-47df-9767-60a12108feac",
         "name": "Bruce Bredickas",
-        "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
         "interviewer": false,
         "intervieweeUsed": true,
         "excluded": false
@@ -80,15 +87,15 @@ export default function Page() {
         "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "9b5e1867-9e2f-4f01-97ae-4dfdd771d346",
         "name": "Katie Wilson",
         "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
-        "interviewer": true,
+        "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "7222d766-21cf-428e-9e07-3c2da3c28df4",
@@ -96,7 +103,7 @@ export default function Page() {
         "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "a20783d0-3ab1-4012-b130-cf323204157c",
@@ -109,7 +116,7 @@ export default function Page() {
     {
         "id": "ae7e541d-3ffe-4f91-8fd8-93307d173f3c",
         "name": "Mike Holtman",
-        "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
         "interviewer": false,
         "intervieweeUsed": false,
         "excluded": false
@@ -117,7 +124,7 @@ export default function Page() {
     {
         "id": "ec20ce10-5a31-4190-8ab3-094ba7009799",
         "name": "Rob Syck",
-        "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
         "interviewer": false,
         "intervieweeUsed": false,
         "excluded": false
@@ -128,12 +135,12 @@ export default function Page() {
         "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "abb64db1-dcff-4c5f-8e15-dc80387081c0",
         "name": "Wade Pulliam",
-        "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
         "interviewer": false,
         "intervieweeUsed": false,
         "excluded": false
@@ -142,9 +149,9 @@ export default function Page() {
         "id": "81caef12-1df1-4c6c-a91c-56ab91a81924",
         "name": "Chris Alexander",
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
-        "interviewer": false,
-        "intervieweeUsed": false,
-        "excluded": false
+        "interviewer": true,
+        "intervieweeUsed": true,
+        "excluded": true
     },
     {
         "id": "51ecad0f-21b4-4ea9-bf43-5e4629270d6c",
@@ -152,7 +159,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "44da3239-96db-476b-9e8e-7c186dfcb7e5",
@@ -160,7 +167,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "e36c8443-f331-4032-acc9-d1837ce71e19",
@@ -168,7 +175,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "9515e70a-23ec-4cc3-b81b-adebe98388d2",
@@ -224,7 +231,7 @@ export default function Page() {
         "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "f2e973ed-0c9c-4484-9e7a-ee33debd9203",
@@ -232,12 +239,12 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": true,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "c33212d6-071c-4864-880c-567bc9f49a2e",
         "name": "Mike Kiely",
-        "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
         "interviewer": false,
         "intervieweeUsed": false,
         "excluded": false
@@ -245,7 +252,7 @@ export default function Page() {
     {
         "id": "b0185494-ae71-4cb1-b4e9-499b088463bf",
         "name": "Re Smith",
-        "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
         "interviewer": false,
         "intervieweeUsed": false,
         "excluded": false
@@ -256,7 +263,7 @@ export default function Page() {
         "teamId": "56c1c1df-bf3d-44da-9b1a-e1df06f700a4",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "6e47d928-e0a8-44ca-b6e5-97a0cbed2d64",
@@ -264,7 +271,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "1c22be41-f462-4493-bf16-beefde6bb06d",
@@ -272,7 +279,7 @@ export default function Page() {
         "teamId": "693e7a42-0300-470f-be0f-fe478a93f013",
         "interviewer": false,
         "intervieweeUsed": false,
-        "excluded": false
+        "excluded": true
     },
     {
         "id": "8fde1464-b9d1-4b1f-86df-1fe23235f63b",
@@ -289,6 +296,30 @@ export default function Page() {
         "interviewer": false,
         "intervieweeUsed": false,
         "excluded": true
+    },
+    {
+        "id": "6a383bef-32b7-43b5-8ed9-11d1be34a80b",
+        "name": "Brianna Nicholson",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
+        "interviewer": false,
+        "intervieweeUsed": false,
+        "excluded": false
+    },
+    {
+        "id": "2092a003-9905-4d43-8009-f9c7e823d4f8",
+        "name": "Jake Nicholson",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
+        "interviewer": false,
+        "intervieweeUsed": false,
+        "excluded": false
+    },
+    {
+        "id": "e733c1a9-2749-43fc-9a24-d7fe59124dc5",
+        "name": "Scott Nicholson",
+        "teamId": "0765cdda-c027-4258-8b2d-324dd2a85fd3",
+        "interviewer": false,
+        "intervieweeUsed": false,
+        "excluded": false
     }
 ]
 );
